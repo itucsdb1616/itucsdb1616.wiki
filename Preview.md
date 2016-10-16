@@ -1,0 +1,4 @@
+Welcome to the itucsdb1616 wiki!
+
+
+We are bunch of students from ITU working for our assignment. Our assignment is to mimic a social web site like facebook,linknd etc... We choose to mimic twitter. And in project we will be using pyhton, html, css and sql. In this git hub project we will be adding weekly updates with our assigments about our project. If you have any questions or claims please contact the one of the contributors of the project. This projects only purpose is educate student and give them some experince about python database development and team work. There is no tangible interest for any of the contributors.
