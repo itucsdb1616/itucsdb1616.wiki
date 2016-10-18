@@ -1,1 +1,1 @@
-![Message screen]((/home/messages_page.png)This page is created by Serkan Bekir to show his own works in the project.
+This page is created by Serkan Bekir to show his own works in the project.
