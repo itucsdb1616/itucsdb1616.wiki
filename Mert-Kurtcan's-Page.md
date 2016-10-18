@@ -2,4 +2,4 @@
 
 ## Milestone 2 
 
-![settings.html](http://tinypic.com/r/24ffxhz/9)
+![settings.html](http://i67.tinypic.com/24ffxhz.png)
