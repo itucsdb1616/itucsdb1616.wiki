@@ -1,5 +1,5 @@
 This Page shows you your tweets. Also in the future patches This page will be transformed into profile page and will ne diffrent for each User.
 
-![Tweets Page (Profile Page)](http://prntscr.com/cz8p50)
+![Tweets Page (Profile Page)](prntscr.com/cz8p50)
 
 Developer Cem Karagoz
