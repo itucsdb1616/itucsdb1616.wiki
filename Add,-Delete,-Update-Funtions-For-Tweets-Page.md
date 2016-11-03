@@ -15,3 +15,10 @@ After
 All Functions
 
 [![image](http://i.hizliresim.com/3AbVJO.png)](http://hizliresim.com/3AbVJO)
+
+
+Get Funtion
+
+[![image](http://i.hizliresim.com/oEDM92.png)](http://hizliresim.com/oEDM92)
+
+Function works and gets the tweet posted by user but it seems can't print to the html file. Investigating.
