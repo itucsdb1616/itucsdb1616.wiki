@@ -4,7 +4,7 @@
 
 ![settings.html](http://i67.tinypic.com/24ffxhz.png)
 
-## Milestone 3
+## Milestone 4
 
 # Settings page:
 
