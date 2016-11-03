@@ -9,3 +9,16 @@ Second picture is also a list page for the lists which has a user as a member wh
 ![](https://s18.postimg.org/tn2hl48w9/ss1.png)
 
 ![](https://s21.postimg.org/eyrgbv1zb/ss2.png)
+
+# Milestone4
+Initial Database
+![](https://s21.postimg.org/g9mt717ef/Screenshot_from_2016_11_03_15_10_24.png)
+Before adding list
+![](https://s11.postimg.org/eqefj8t9v/Screenshot_from_2016_11_03_15_10_10.png)
+After adding. Now list page will show 2 lists
+![](https://s11.postimg.org/yvyme67jn/Screenshot_from_2016_11_03_15_11_52.png)
+After deletion. It will go to the initial page
+![](https://s11.postimg.org/eqefj8t9v/Screenshot_from_2016_11_03_15_10_10.png)
+After update. It will change the name of the  second list (Became Ikinci Liste)
+![](https://s21.postimg.org/ful86b4pz/Screenshot_from_2016_11_03_15_13_32.png)
+
