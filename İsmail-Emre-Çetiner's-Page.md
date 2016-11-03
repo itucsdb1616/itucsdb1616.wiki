@@ -12,11 +12,13 @@ This page is created by İsmail Emre Çetiner to show his own work in the projec
 
 ***
 
+
 ![Follow/Unfollow page](http://i.hizliresim.com/byzP1G.png)
 
 ![Follow/Unfollow page function](http://i.hizliresim.com/VEqjJP.png)
 
 ***
+
 
 ![After following a user (insert,update)](http://i.hizliresim.com/dXy9r7.png)
 
@@ -24,10 +26,7 @@ This page is created by İsmail Emre Çetiner to show his own work in the projec
 
 ***
 
+
 ![After unfollowing a user (delete,update)](http://i.hizliresim.com/A3RjVz.png)
 
 ![Unfollow function](http://i.hizliresim.com/40BNAp.png)
-
-
-
-
