@@ -23,6 +23,26 @@ After update. It will change the name of the  second list (Became Ikinci Liste)
 ![](https://s21.postimg.org/ful86b4pz/Screenshot_from_2016_11_03_15_13_32.png)
 
 #Milestone5
+
+FOR LISTS
+Initial(LISTS owner perspective)
+![](https://s11.postimg.org/xu2yo4mgz/initial.png)
+After list adding(LISTS owner perspective)
+![](https://s17.postimg.org/tl2p0o71b/afterlistadding.png)
+Before Name Change(listpage owner perspective)
+![](https://s17.postimg.org/nujlbrryn/beforenamechange.png)
+After Name Change(listpage owner perspective)
+![](https://s21.postimg.org/i6htynp53/afternamechange.png)
+After deleting(LISTSpage)
+https://s22.postimg.org/8o3zeve01/afterdelete.png
+Before adding insider to the list(listpage owner perspective)
+![](https://s14.postimg.org/3s3r0xf6p/beforeaddinginsider.png)
+After adding insider to the list(listpage insider perspective)
+Now member can see the list in memberoflist's page
+![](https://s15.postimg.org/s067h7auz/aftermemberadding_memberperspective.png)
+
+FOR POLLS
+
 Initial Database
 ![](https://s14.postimg.org/pxmm3h76p/initial_database.png)
 No rows in POLLS table
