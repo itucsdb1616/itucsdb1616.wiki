@@ -37,5 +37,5 @@ Before Delete or Update Operation
 After Updating The Question
 ![](https://s15.postimg.org/8hfal5tzf/after_question_update.png)
 After Deleting The Poll
-![](https://postimg.org/image/4095ycoe9/5cbdee18/)
+![](https://s16.postimg.org/j8z3c4i2t/after_delete_poll.png)
 
