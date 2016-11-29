@@ -29,4 +29,17 @@
 [![set5.jpg](https://s18.postimg.org/yprqf4myx/set5.jpg)](https://postimg.org/image/u3vm6s1fp/)
 
 
+## Milestone 5
+
+# Notifications page:
+[![2.png](https://s4.postimg.org/qud9419fx/image.png)](https://postimg.org/image/xktqdgwll/)
+
+#If someone follows you, you get notifications about it.
+
+[![1.png](https://s18.postimg.org/bfhscbjnt/image.png)](https://postimg.org/image/plxj7juit/)
+
+#If you want to get rid of these notification, there is turn off button.
+
+[![3.png](https://s3.postimg.org/uy9gqq383/image.png)](https://postimg.org/image/qcdcidhov/)
+
 
