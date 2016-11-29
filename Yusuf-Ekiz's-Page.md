@@ -22,3 +22,20 @@ After deletion. It will go to the initial page
 After update. It will change the name of the  second list (Became Ikinci Liste)
 ![](https://s21.postimg.org/ful86b4pz/Screenshot_from_2016_11_03_15_13_32.png)
 
+#Milestone5
+Initial Database
+![](https://s14.postimg.org/pxmm3h76p/initial_database.png)
+No rows in POLLS table
+Before adding a poll (website)
+![](https://s21.postimg.org/ulqj0a4jb/Before_adding_a_poll.png)
+After adding a poll (website)
+![](https://s17.postimg.org/sttkg1nsv/after_adding_a_poll.png)
+After adding a poll(database)
+![](https://s15.postimg.org/uskg2q323/after_adding_database.png)
+Before Delete or Update Operation
+![](https://s12.postimg.org/4ac6ez559/Before_delete_or_update_poll_paga.png)
+After Updating The Question
+![](https://s15.postimg.org/8hfal5tzf/after_question_update.png)
+After Deleting The Poll
+![](https://postimg.org/image/4095ycoe9/5cbdee18/)
+
